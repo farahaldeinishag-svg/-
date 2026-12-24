@@ -1,4 +1,4 @@
-name: Build and deploy preview to GitHub Pages
+name: Build and deploy Nafeer website
 
 on:
   push:
@@ -22,10 +22,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Prepare static site
+      - name: Prepare Nafeer static site
         run: |
           mkdir -p _site
-          cp index.html styles.css script.js _site/
+          unzip -o nafeer-site.zip -d _site
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
