@@ -1,87 +1,48 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="منظمة خلاوي عباد الرحمن للإغاثة والتنمية — خدمة القرآن الكريم والإنسان، إغاثةً وتنميةً.">
-  <meta name="theme-color" content="#123c32">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="منظمة خلاوي عباد الرحمن للإغاثة والتنمية">
-  <meta property="og:description" content="خدمة القرآن الكريم والعمل الإنساني والتنمية.">
-  <title>منظمة خلاوي عباد الرحمن للإغاثة والتنمية</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c32">
+<meta name="description" content="منظمة النفير للإعمار والتنمية — مبادرات إنسانية وتنموية تنطلق من المجتمع في دارفور.">
+<title>منظمة النفير للإعمار والتنمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#123c32;--deep:#09251f;--gold:#c5a56a;--cream:#f5f1e8;--ink:#20332d;--muted:#66746e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);background:#fbfaf7;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.top{background:var(--deep);color:#e9e4d8;font-size:13px;padding:7px 0}.top .wrap{display:flex;justify-content:space-between;gap:16px}
+header{background:#fff;border-bottom:1px solid #e8e5dc;position:sticky;top:0;z-index:10}.head{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--green);font-weight:700}.mark{width:43px;height:43px;border:1px solid var(--gold);display:grid;place-items:center;border-radius:50%;font-size:23px;color:var(--gold)}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:400}
+nav{display:flex;gap:22px;align-items:center;font-size:14px}nav a:hover{color:#a17d43}
+.hero{color:white;min-height:600px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(7,30,25,.91),rgba(7,30,25,.67) 55%,rgba(7,30,25,.24)),url("https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=2000&q=85") center/cover}
+.hero-content{padding:95px 0;max-width:730px}.eyebrow{color:#e3c991;font-size:14px;letter-spacing:.04em}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.2;margin:20px 0}.hero p{font-size:19px;color:#f0eee7;max-width:650px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:12px 25px;background:var(--gold);color:#182a23;font-weight:700;border-radius:3px}.btn.ghost{background:transparent;border:1px solid #ffffff8c;color:#fff}
+.band{background:var(--cream);padding:23px 0}.band .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center;color:var(--green);font-weight:600}
+section.content{padding:82px 0}.kicker{color:#9a7843;font-size:13px;font-weight:700}.section-title{font-size:clamp(30px,4vw,44px);color:var(--green);margin:8px 0 16px;line-height:1.35}.intro{max-width:760px;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:35px}.card{background:white;border:1px solid #e9e5dc;box-shadow:0 10px 28px #17372b0b}.card img{width:100%;height:220px;object-fit:cover;display:block}.card-body{padding:22px}.card h3{color:var(--green);margin:0 0 8px}.card p{color:var(--muted);margin:0}
+.note{margin-top:28px;padding:14px 18px;background:#f1eadb;border-right:3px solid var(--gold);font-size:13px;color:#5b625c}
+.cta{background:var(--green);color:#fff;padding:65px 0}.cta h2{font-size:35px;margin:0 0 10px}.cta p{color:#d7e0d9;max-width:700px}
+footer{background:var(--deep);color:#d6ddd8;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:850px){nav{display:none}.cards{grid-template-columns:1fr 1fr}.hero{min-height:520px}.band .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.hero{min-height:500px}.hero p{font-size:16px}.head{min-height:72px}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
-  <div class="topbar"><div class="container topbar-inner"><span>معاً لخدمة القرآن الكريم والإنسان</span><span class="languages" lang="ar">اللغة العربية</span></div></div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
-        <img class="brand-logo" src="assets/logo.svg" alt="" aria-hidden="true">
-        <span><strong>خلاوي عباد الرحمن</strong><small>للإغاثة والتنمية</small></span>
-      </a>
-      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
-      <nav class="nav" aria-label="القائمة الرئيسية">
-        <a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="programs.html">برامجنا</a><a href="projects.html">مشاريعنا</a><a href="news.html">الأخبار</a><a href="donations.html">التبرعات والشفافية</a><a href="governance.html">الحوكمة والإدارة</a><a href="volunteer.html">التطوع والشراكات</a><a href="#contact">تواصل معنا</a>
-      </nav>
-      <a class="button button-small" href="#contact">تواصل معنا</a>
-    </div>
-  </header>
-  <main id="main-content">
-    <section class="hero hero-editorial" id="home">
-      <div class="hero-editorial-grain" aria-hidden="true"></div>
-      <div class="container hero-editorial-grid">
-        <div class="hero-editorial-copy">
-          <div class="hero-overline"><span></span> منظمة خلاوي عباد الرحمن للإغاثة والتنمية</div>
-          <h1>القرآنُ نورٌ<br><em>والإنسانُ غاية</em></h1>
-          <p>نعمل على خدمة كتاب الله، ومساندة الإنسان، والإسهام في بناء مجتمعات أكثر تعلّماً وتكافلاً.</p>
-          <div class="hero-actions">
-            <a class="button hero-primary" href="about.html">اكتشف رسالتنا <span>←</span></a>
-            <a class="hero-secondary" href="programs.html">مجالات عملنا <span>↗</span></a>
-          </div>
-        </div>
-        <div class="hero-editorial-art" aria-label="تصميم فني تجريدي مستوحى من صفحات المصحف والزخرفة الإسلامية">
-          <div class="art-frame">
-            <div class="art-frame-inner">
-              <span class="art-bism">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</span>
-              <div class="art-rule"></div>
-              <span class="art-arabic">خدمةُ<br>القرآن</span>
-              <span class="art-english">QURAN • HUMANITY • DEVELOPMENT</span>
-            </div>
-          </div>
-          <div class="art-index"><b>01</b><span>رسالة قرآنية<br>وأثر إنساني</span></div>
-          <div class="art-side-note">من أجل الإنسان والمجتمع</div>
-        </div>
-      </div>
-      <div class="hero-footer-line"><div class="container"><span>تعليم القرآن الكريم</span><i></i><span>العمل الإنساني</span><i></i><span>التنمية المجتمعية</span></div></div>
-    </section>
-    <section class="program-strip" id="programs"><div class="container program-grid">
-      <a class="program-item" href="programs.html#program-quran"><span>۞</span><b>القرآن الكريم</b><small>الخلاوي وبرامج التحفيظ</small></a>
-      <a class="program-item" href="programs.html#program-relief"><span>♡</span><b>الإغاثة والطوارئ</b><small>مساندة المحتاجين</small></a>
-      <a class="program-item" href="programs.html#program-development"><span>⌂</span><b>التعليم والتنمية</b><small>بناء القدرات والمجتمع</small></a>
-      <a class="program-item" href="projects.html"><span>✧</span><b>المشاريع والإنجازات</b><small>مبادرات وأعمال المنظمة</small></a>
-    </div></section>
-    <section class="section about" id="about"><div class="container about-grid">
-      <div class="section-visual"><div class="visual-card"><span class="visual-icon">✦</span><strong>رسالة تمتد<br>إلى الإنسان والمجتمع</strong><small>خدمة القرآن • العمل الإنساني • التنمية</small></div><div class="visual-caption">هوية إنسانية تنطلق من قيم القرآن الكريم</div></div>
-      <div class="section-copy"><span class="section-kicker">من نحن</span><h2>رسالة قرآنية<br>وأثر إنساني مستدام</h2><p>منظمة خلاوي عباد الرحمن للإغاثة والتنمية، منظمة أهلية تُعنى بخدمة القرآن الكريم والعمل الإنساني والتنموي. نعمل على دعم التعليم القرآني، ومساندة المحتاجين، والإسهام في تنمية المجتمعات.</p><p class="review-note">تُستكمل المعلومات التاريخية والإدارية وفق الوثائق المعتمدة للمنظمة.</p><a class="button button-outline" href="#contact">تواصل مع المنظمة</a></div>
-    </div></section>
-    <section class="section programs-section"><div class="container"><div class="section-heading"><span class="section-kicker">مجالات العمل</span><h2>برامجنا ومجالات اهتمامنا</h2><p>مسارات عمل متكاملة لخدمة الإنسان والمجتمع.</p></div>
-      <div class="cards-grid">
-        <article class="info-card" id="program-quran"><span class="card-icon">۞</span><h3>خلاوي القرآن الكريم</h3><p>دعم التعليم القرآني وبرامج التحفيظ والعناية بطلاب القرآن الكريم.</p></article>
-        <article class="info-card" id="program-relief"><span class="card-icon">♡</span><h3>الإغاثة والطوارئ</h3><p>المساهمة في الاستجابة للاحتياجات الإنسانية ومساندة الأسر والمجتمعات المتأثرة.</p></article>
-        <article class="info-card" id="program-development"><span class="card-icon">⌂</span><h3>التعليم والصحة والتنمية</h3><p>الإسهام في المبادرات التعليمية والصحية وبرامج التدريب وبناء القدرات.</p></article>
-        <article class="info-card"><span class="card-icon">✧</span><h3>التطوع والشراكات</h3><p>تعزيز التعاون مع الأفراد والمؤسسات والشركاء لخدمة أهداف المنظمة.</p></article>
-      </div>
-    </div></section>
-    <section class="impact" id="work"><div class="container impact-inner"><div><span class="section-kicker light">نعمل معاً</span><h2>شراكة تصنع أثراً<br>في حياة الناس</h2><p>نؤمن بأن خدمة القرآن الكريم والعمل الإنساني والتنمية مسؤولية مشتركة.</p></div><a class="button button-light" href="projects.html">استكشف مشاريعنا <span>←</span></a></div></section>
-    <section class="section field-gallery" aria-labelledby="field-gallery-title"><div class="container"><div class="section-heading"><span class="section-kicker">التوثيق البصري</span><h2 id="field-gallery-title">من الميدان إلى المجتمع</h2><p>مساحات مخصصة لصور أصلية من أنشطة المنظمة بعد التحقق والموافقة على نشرها.</p></div><div class="field-gallery-grid"><div class="media-placeholder" role="img" aria-label="مساحة مخصصة لصورة أصلية معتمدة: خدمة القرآن الكريم"><span class="media-placeholder-mark" aria-hidden="true">✧</span><span class="media-placeholder-label">صورة موثقة — تُضاف بعد الاعتماد</span></div><div class="media-placeholder" role="img" aria-label="مساحة مخصصة لصورة أصلية معتمدة: العمل الإنساني"><span class="media-placeholder-mark" aria-hidden="true">✧</span><span class="media-placeholder-label">صورة موثقة — تُضاف بعد الاعتماد</span></div><div class="media-placeholder" role="img" aria-label="مساحة مخصصة لصورة أصلية معتمدة: التعليم والتنمية"><span class="media-placeholder-mark" aria-hidden="true">✧</span><span class="media-placeholder-label">صورة موثقة — تُضاف بعد الاعتماد</span></div></div><p class="media-disclaimer">لا تحتوي هذه المساحات حالياً على صور أنشطة فعلية؛ ستُستبدل بصور موثقة ومعتمدة فقط.</p></div></section>
-    <section class="section news-section" id="news"><div class="container"><div class="section-heading"><span class="section-kicker">المستجدات</span><h2>الأخبار والتقارير</h2><p>مساحة لنشر أخبار المنظمة وتقارير أنشطتها بعد اعتمادها رسمياً.</p></div><div class="news-placeholder"><span>✦</span><div><b>سيتم نشر الأخبار والتقارير المعتمدة هنا</b><small>سيتم نشر الأخبار والتقارير بعد اعتمادها من إدارة المنظمة.</small></div><a class="button button-outline" href="news.html">عرض صفحة الأخبار والتقارير</a></div></div></section>
-    <section class="contact-section" id="contact"><div class="container contact-inner"><div><span class="section-kicker light">نحن بالقرب</span><h2>للتواصل والشراكة</h2><p>للاستفسارات أو التعاون أو التطوع، يمكن إضافة قنوات التواصل الرسمية بعد مراجعتها واعتمادها.</p></div><div class="contact-placeholder"><b>بيانات التواصل الرسمية</b><span>بانتظار اعتماد البريد وأرقام الهاتف والعناوين من إدارة المنظمة.</span></div></div></section>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><a class="brand brand-footer" href="#home"><img class="brand-logo" src="assets/logo.svg" alt="" aria-hidden="true"><span><strong>خلاوي عباد الرحمن</strong><small>للإغاثة والتنمية</small></span></a><p>الموقع قيد التطوير والمراجعة المؤسسية.</p><small>© <span id="year"></span> منظمة خلاوي عباد الرحمن للإغاثة والتنمية</small></div></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="top"><div class="wrap"><span>من المجتمع يبدأ الإعمار</span><span>المقر الرئيسي: زالنجي — وسط دارفور — السودان</span></div></div>
+<header><div class="wrap head"><a class="brand" href="./"><span class="mark">ن</span><span>منظمة النفير للإعمار والتنمية<small>إعمارٌ ينهض بالمجتمع</small></span></a><nav aria-label="التنقل"><a href="#about">من نحن</a><a href="#work">مجالات العمل</a><a href="#projects">المشروعات</a><a href="#contact">تواصل معنا</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">منظمة النفير للإعمار والتنمية</div><h1>من المجتمع<br>يبدأ الإعمار</h1><p>نعمل من أجل مجتمعات أكثر قدرةً على التعافي والنمو، عبر مبادرات إنسانية وتنموية تضع الإنسان وكرامته في قلب الأولويات.</p><div class="actions"><a class="btn" href="#about">تعرّف على المنظمة</a><a class="btn ghost" href="#work">مجالات العمل</a></div></div></div></section>
+<div class="band"><div class="wrap"><span>الإنسان أولاً</span><span>تنمية تقودها المجتمعات</span><span>شراكة ومسؤولية</span></div></div>
+<section class="content" id="about"><div class="wrap"><div class="kicker">من نحن</div><h2 class="section-title">إرادة مجتمعية نحو مستقبل أفضل</h2><p class="intro">منظمة النفير للإعمار والتنمية منظمة تُعنى بالإسهام في الإعمار والتنمية والعمل الإنساني، انطلاقاً من احتياجات المجتمعات المحلية وبما يعزز المشاركة والقدرة على التعافي والاستدامة.</p><div class="note">تُستكمل البيانات التعريفية والتاريخ المؤسسي والقيادة والوثائق الرسمية بعد مراجعتها واعتمادها من إدارة المنظمة.</div></div></section>
+<section class="content" id="work" style="background:#f4f2ec"><div class="wrap"><div class="kicker">مجالات العمل</div><h2 class="section-title">مسارات نحو التعافي والتنمية</h2><div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80" alt="أطفال في نشاط مجتمعي — صورة تعبيرية"><div class="card-body"><h3>التعليم وبناء القدرات</h3><p>دعم فرص التعلم وتنمية المهارات وتعزيز قدرات الأفراد والمجتمعات.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80" alt="متطوعون في عمل مجتمعي — صورة تعبيرية"><div class="card-body"><h3>العمل الإنساني</h3><p>المساهمة في الاستجابة للاحتياجات الإنسانية ومساندة الفئات المتأثرة.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="مبانٍ وعمران — صورة تعبيرية"><div class="card-body"><h3>الإعمار والتنمية</h3><p>الإسهام في التعافي وتحسين البيئة المجتمعية وتعزيز التنمية المستدامة.</p></div></article>
+</div><div class="note">الصور المعروضة صور تعبيرية عامة وليست توثيقاً لمشروعات أو أنشطة نفذتها المنظمة.</div></div></section>
+<section class="content" id="projects"><div class="wrap"><div class="kicker">المشروعات والتقارير</div><h2 class="section-title">العمل الموثّق أساس الثقة</h2><p class="intro">ستُنشر هنا المشروعات والأنشطة والتقارير بعد تزويد الموقع بالمعلومات والمواد المعتمدة من المنظمة. لا تُعرض حالياً أرقام أو إنجازات غير موثقة.</p></div></section>
+<section class="cta" id="contact"><div class="wrap"><h2>معاً من أجل مجتمع أقوى</h2><p>المقر الرئيسي: زالنجي، ولاية وسط دارفور، إقليم دارفور، السودان.</p><p>قنوات التواصل الرسمية ستُضاف بعد اعتمادها من إدارة المنظمة.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© منظمة النفير للإعمار والتنمية</span><span>الموقع قيد المراجعة المؤسسية</span></div></footer>
+</body></html>
