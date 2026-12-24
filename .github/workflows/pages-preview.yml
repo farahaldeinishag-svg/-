@@ -26,6 +26,11 @@ jobs:
         run: |
           mkdir -p _site
           unzip -o nafeer-site.zip -d _site
+          if [ -d _site/nafeer-website ]; then
+            cp -a _site/nafeer-website/. _site/
+            rm -rf _site/nafeer-website
+          fi
+          test -f _site/index.html
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
