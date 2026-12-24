@@ -25,26 +25,7 @@ jobs:
       - name: Prepare Nafeer static site
         run: |
           mkdir -p _site
-          unzip -o nafeer-site.zip -d _site
-          if [ -f nafeer-responsive-patch.zip ]; then
-            unzip -o nafeer-responsive-patch.zip -d _site
-          fi
-          if [ -f nafeer-image-patch.zip ]; then
-            unzip -o nafeer-image-patch.zip -d _site
-          fi
-          if [ -d _site/nafeer-website ]; then
-            cp -a _site/nafeer-website/. _site/
-            rm -rf _site/nafeer-website
-          fi
-          test -f _site/index.html
-          if [ -f _site/responsive-fix.css ]; then
-            cat _site/responsive-fix.css >> _site/styles.css
-            rm _site/responsive-fix.css
-          fi
-          if [ -f _site/image-fix.css ]; then
-            cat _site/image-fix.css >> _site/styles.css
-            rm _site/image-fix.css
-          fi
+          cp index.html about.html programs.html projects.html news.html governance.html contact.html _site/
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
