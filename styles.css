@@ -211,3 +211,47 @@ body{background:#fbfaf6;color:var(--ink);font-family:"Cairo",Tahoma,sans-serif}
  .news-placeholder .button{width:100%;justify-content:center;margin-right:0}
  .impact-inner,.contact-inner{gap:18px}
 }
+
+
+/* Interior pages — unified with the new institutional identity */
+.page-hero{
+ background:#f0eee5!important;color:#173d32!important;padding:76px 0 68px!important;
+ border-bottom:1px solid #e2dfd4;position:relative;overflow:hidden
+}
+.page-hero:after{content:"";position:absolute;left:-55px;bottom:-155px;width:360px;height:360px;border:1px solid #c9b98f;transform:rotate(45deg);pointer-events:none}
+.page-hero .container{position:relative;z-index:1}
+.page-hero .breadcrumb{color:#718078!important;font-size:11px;letter-spacing:.2px;margin-bottom:30px}
+.page-hero .breadcrumb a{color:#8a7040!important}
+.page-hero .section-kicker{color:#947847!important;font-size:11px;letter-spacing:1px}
+.page-hero h1{font-size:clamp(42px,6vw,68px)!important;line-height:1.25!important;letter-spacing:-1.5px;margin:12px 0 18px!important;color:#173d32!important}
+.page-hero p{color:#596b61!important;max-width:700px!important;font-size:15px!important;line-height:2.15}
+.page-hero .breadcrumb:before{content:"";display:inline-block;width:24px;height:1px;background:#b6975c;vertical-align:middle;margin-left:10px}
+.prose-card,.program-detail,.gov-card,.vol-card,.project-card,.news-card,.donation-card{
+ background:#fbfaf6!important;border:0!important;border-top:1px solid #d9d6ca!important;border-radius:0!important;
+ box-shadow:none!important;padding:30px!important
+}
+.prose-card h2,.program-detail h2,.gov-card h2,.vol-card h2{color:#173d32!important;font-size:21px!important}
+.prose-card p,.program-detail p,.gov-card p,.vol-card p{color:#617067!important;line-height:2.15}
+.principles,.program-layout,.gov-grid,.vol-grid{gap:1px!important;background:#e3e0d5;border:1px solid #e3e0d5}
+.principle{border:0!important;border-radius:0!important;background:#f1efe6!important;padding:24px!important}
+.program-detail .symbol,.gov-card .symbol,.vol-card .symbol{
+ width:46px!important;height:46px!important;border-radius:50%!important;background:#e9e5d8!important;color:#315b43!important
+}
+.editorial-note,.pending-copy,.safety-note,.gov-alert{
+ border:0!important;border-right:2px solid #c8a56a!important;border-radius:0!important;
+ background:#f1eee4!important;color:#756441!important;padding:14px 17px!important
+}
+.next-step,.partnership-panel{background:#f0eee5!important;border:0!important;border-radius:0!important;padding:32px!important}
+.partner-item{background:#fbfaf6!important;border:0!important;border-right:1px solid #ded9ca!important;border-radius:0!important}
+.org-level{border:0!important;border-right:2px solid #c8a56a!important;border-radius:0!important;box-shadow:none!important;background:#f1efe7!important}
+.news-empty{border-radius:0!important;background:#f0eee5!important;border:0!important}
+.contact-section{background:#173d32!important}
+.contact-placeholder{border-radius:0!important;background:transparent!important;border:1px solid rgba(255,255,255,.3)!important}
+.back-home,.next-step .button{border-radius:2px!important}
+@media(max-width:680px){
+ .page-hero{padding:52px 0 46px!important}
+ .page-hero .breadcrumb{margin-bottom:22px}
+ .page-hero h1{font-size:42px!important}
+ .prose-card,.program-detail,.gov-card,.vol-card{padding:23px!important}
+ .next-step,.partnership-panel{padding:23px!important}
+}
