@@ -29,6 +29,9 @@ jobs:
           if [ -f nafeer-responsive-patch.zip ]; then
             unzip -o nafeer-responsive-patch.zip -d _site
           fi
+          if [ -f nafeer-image-patch.zip ]; then
+            unzip -o nafeer-image-patch.zip -d _site
+          fi
           if [ -d _site/nafeer-website ]; then
             cp -a _site/nafeer-website/. _site/
             rm -rf _site/nafeer-website
@@ -37,6 +40,10 @@ jobs:
           if [ -f _site/responsive-fix.css ]; then
             cat _site/responsive-fix.css >> _site/styles.css
             rm _site/responsive-fix.css
+          fi
+          if [ -f _site/image-fix.css ]; then
+            cat _site/image-fix.css >> _site/styles.css
+            rm _site/image-fix.css
           fi
           touch _site/.nojekyll
       - name: Upload Pages artifact
